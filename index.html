@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year 🤍</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOVE PARTICLES -->
+<div class="particles"></div>
+
+<!-- INTRO -->
+<div class="intro" id="intro">
+  <h1>Happy New Year Inceess Myy Lovelyy Wifeee 🤍</h1>
+  <p>
+    Tahun ini datang dengan banyak hal,
+    tapi tidak ada yang lebih istimewa
+    dibanding satu hadiah kecil
+    yang tidak pernah kuduga.
+    Aku bertemu sayang di tahun ini.
+    Mengenal sayang di tahun ini.
+    Dan tanpa sadar,
+    menjadikan sayang bagian penting
+    dari hidupku di tahun ini.
+    Sayang bukan kado yang dibungkus pita,
+    tapi kehadiran sayang
+    membawa rasa hangat
+    yang tidak bisa digantikan apa pun.
+    Dan sebelum tahun ini benar-benar berlalu,
+    aku hanya ingin mengatakan:
+    terima kasih
+    karena sudah menjadi
+    hadiah terbaik yang pernah kuterima.
+  </p>
+  <button onclick="startStory()">Mulai Cerita</button>
+</div>
+
+<!-- STORY -->
+<div class="container hidden" id="story">
+  <div class="panel">
+    <div class="photo">
+      <img id="photo" src="">
+    </div>
+    <div class="text">
+      <p id="text"></p>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="prevBtn" onclick="prev()">Prev</button>
+    <button id="nextBtn" onclick="next()">Next</button>
+  </div>
+</div>
+
+<!-- ENDING -->
+<div class="container hidden" id="ending">
+  <p>
+    Di tahun yang baru ini,
+    aku tidak meminta hal yang berlebihan.
+    Aku hanya berharap
+    kita bisa menjadi lebih baik,
+    lebih saling memahami,
+    dan lebih kuat dari hari ke hari.
+    Semoga hubungan ini terus berkembang,
+    bukan karena tuntutan,
+    tapi karena keinginan
+    untuk saling menjaga.
+    Aku ingin terus belajar,
+    bertumbuh,
+    dan berjalan
+    bersama sayang.
+
+    Lopyuuuu alwayss foreveerr inceess myy lovelyy wifeee  
+    Foreverr and Always I'm Yours Inceess Myyy Lovelyy Wifeee
+  </p>
+
+  <button onclick="goToFavorite()">Surprise 💖</button>
+</div>
+
+<!-- FOTO FAVORIT -->
+<div class="container hidden" id="favorite">
+  <h2>Foto Favorit 💗</h2>
+
+  <img src="images/foto-favorit.jpg" class="favorite-photo">
+
+  <button onclick="restart()">Ulang Cerita</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
